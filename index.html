@@ -215,11 +215,32 @@
     .social-link:hover { color: var(--white); }
     .social-link svg { width: 20px; height: 20px; fill: currentColor; }
 
+    /* SHOWCASE */
+    .showcase-section { background: var(--gray-50); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
+    .showcase-inner {
+      display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: center; max-width: 1200px; margin: 0 auto;
+    }
+    .showcase-text {}
+    .showcase-text h2 { font-size: clamp(1.5rem, 3.5vw, 2.1rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 16px; }
+    .showcase-text p { font-size: 1rem; color: var(--gray-500); line-height: 1.7; margin-bottom: 24px; }
+    .showcase-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .showcase-list li { font-size: 0.9rem; color: var(--gray-900); font-weight: 500; }
+    .showcase-list li::first-line { color: var(--green); }
+    .showcase-image { position: relative; }
+    .showcase-image img {
+      width: 100%; border-radius: 12px;
+      box-shadow: 0 20px 56px rgba(0,0,0,0.25), 0 4px 16px rgba(0,0,0,0.1);
+      display: block;
+    }
+
     @media (max-width: 860px) {
       .hero-inner { grid-template-columns: 1fr; gap: 40px; }
       .hero-text { text-align: center; }
       .hero-ctas { justify-content: center; }
       .hero-screenshot { max-width: 540px; margin: 0 auto; }
+      .showcase-inner { grid-template-columns: 1fr; gap: 40px; }
+      .showcase-text { order: 1; }
+      .showcase-image { order: 2; max-width: 540px; margin: 0 auto; }
     }
     @media (max-width: 640px) {
       nav { padding: 0 4%; }
@@ -522,6 +543,26 @@
       <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
       <h3>Contabilidad</h3>
       <p>Diario, mayor, sumas y saldos, estados contables RT 54, ajuste por inflación y conciliación bancaria. Módulo opcional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECCIÓN LIBRO IVA DIGITAL -->
+<section class="section showcase-section">
+  <div class="showcase-inner">
+    <div class="showcase-text">
+      <div class="section-label">Impuestos al día</div>
+      <h2>Libro IVA Digital listo para importar en ARCA</h2>
+      <p>Puente Contable arma automáticamente los cuatro archivos del Libro IVA Digital (ventas, compras, comprobantes y alícuotas) con el diseño de la RG 4597. Los descargás en un clic y los importás directamente en el Portal IVA de ARCA.</p>
+      <ul class="showcase-list">
+        <li>✓ Posición de IVA con débito y crédito fiscal</li>
+        <li>✓ Apertura por actividad y tipo de cliente</li>
+        <li>✓ Detalle de percepciones (IVA, IIBB, Ganancias)</li>
+        <li>✓ Mes cerrado: datos bloqueados, sin errores de último momento</li>
+      </ul>
+    </div>
+    <div class="showcase-image">
+      <img src="screenshot-libro-iva.jpg" alt="Libro IVA Digital en Puente Contable" width="800" height="600" loading="lazy">
     </div>
   </div>
 </section>
