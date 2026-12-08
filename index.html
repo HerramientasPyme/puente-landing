@@ -126,17 +126,30 @@
     .feature-card p { font-size: 0.9rem; color: var(--gray-500); line-height: 1.6; }
 
     /* STEPS */
-    .steps-section { background: var(--gray-50); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
-    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
-    .step { text-align: center; }
-    .step-number {
-      width: 52px; height: 52px; border-radius: 50%;
-      background: var(--green); color: var(--white);
-      font-size: 1.3rem; font-weight: 800;
-      display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+    .steps-section { background: var(--gray-900); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
+    .steps-section .section-label { color: #4ade80; }
+    .steps-section h2 { color: #fff; }
+    .steps-flow { display: flex; align-items: flex-start; justify-content: center; gap: 0; max-width: 1000px; margin: 0 auto; }
+    .step { text-align: center; flex: 1; padding: 0 16px; position: relative; }
+    .step-icon {
+      width: 88px; height: 88px; border-radius: 24px;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14);
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;
+      transition: background 0.2s;
     }
-    .step h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 10px; }
-    .step p { font-size: 0.9rem; color: var(--gray-500); }
+    .step-icon svg { width: 44px; height: 44px; }
+    .step-tag { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #4ade80; margin-bottom: 10px; }
+    .step h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
+    .step p { font-size: 0.88rem; color: rgba(255,255,255,0.55); line-height: 1.6; }
+    .step-items { list-style: none; margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+    .step-items li { font-size: 0.82rem; color: rgba(255,255,255,0.45); }
+    .step-items li::before { content: "·  "; color: #4ade80; font-weight: 700; }
+    .step-arrow { flex: 0 0 auto; display: flex; align-items: center; padding-top: 44px; color: rgba(255,255,255,0.2); }
+    .step-arrow svg { width: 32px; height: 32px; }
+    @media (max-width: 720px) {
+      .steps-flow { flex-direction: column; align-items: center; gap: 32px; }
+      .step-arrow { padding-top: 0; transform: rotate(90deg); }
+    }
 
     /* PRICING */
     .pricing-section { background: var(--white); }
@@ -609,26 +622,82 @@
 </section>
 
 <section class="section steps-section">
-  <div style="text-align:center; margin-bottom: 48px;">
+  <div style="text-align:center; margin-bottom: 56px;">
     <div class="section-label">¿Cómo funciona?</div>
-    <h2>Tres pasos para empezar</h2>
+    <h2>Importar · Liquidar · Presentar</h2>
   </div>
-  <div class="steps-grid">
+  <div class="steps-flow">
+
+    <!-- PASO 1: IMPORTAR -->
     <div class="step">
-      <div class="step-number">1</div>
-      <h3>Creás tu cuenta</h3>
-      <p>Registrate gratis en minutos. Sin tarjeta, sin contratos. Tenés 30 días para probar el plan Completo.</p>
+      <div class="step-icon">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 6v20M14 18l8 8 8-8" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 32h28v4a2 2 0 01-2 2H10a2 2 0 01-2-2v-4z" fill="#4ade80" fill-opacity="0.15" stroke="#4ade80" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="step-tag">Paso 1</div>
+      <h3>Importar</h3>
+      <p>Traés los comprobantes desde ARCA con un clic. Sin tipear, sin errores.</p>
+      <ul class="step-items">
+        <li>Mis Comprobantes de ARCA</li>
+        <li>Archivo Excel propio</li>
+        <li>Percepciones de ARBA y SIFERE</li>
+      </ul>
     </div>
+
+    <!-- FLECHA -->
+    <div class="step-arrow">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 16h20M18 8l8 8-8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <!-- PASO 2: LIQUIDAR -->
     <div class="step">
-      <div class="step-number">2</div>
-      <h3>Cargás tus clientes</h3>
-      <p>Agregás a tus clientes con su CUIT. El sistema los organiza y te muestra todo su estado impositivo.</p>
+      <div class="step-icon">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="6" width="28" height="32" rx="3" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-width="2"/>
+          <path d="M14 16h16M14 22h16M14 28h10" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="33" cy="31" r="6" fill="#4ade80" fill-opacity="0.15" stroke="#4ade80" stroke-width="1.5"/>
+          <path d="M30 31l2 2 4-4" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="step-tag">Paso 2</div>
+      <h3>Liquidar</h3>
+      <p>IVA, IIBB, sueldos y contabilidad se calculan solos. Vos revisás y cerrás el mes.</p>
+      <ul class="step-items">
+        <li>Posición de IVA y Libro IVA Digital</li>
+        <li>Ingresos Brutos y Convenio Multilateral</li>
+        <li>Sueldos y asientos contables</li>
+      </ul>
     </div>
+
+    <!-- FLECHA -->
+    <div class="step-arrow">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 16h20M18 8l8 8-8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <!-- PASO 3: PRESENTAR -->
     <div class="step">
-      <div class="step-number">3</div>
-      <h3>Trabajás conectado</h3>
-      <p>Vos desde el panel del estudio, tus clientes desde su portal propio. Todo sincronizado en tiempo real.</p>
+      <div class="step-icon">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 38c8.837 0 16-7.163 16-16S30.837 6 22 6 6 13.163 6 22s7.163 16 16 16z" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-width="2"/>
+          <path d="M14 22l6 6 10-12" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="step-tag">Paso 3</div>
+      <h3>Presentar</h3>
+      <p>Descargás los archivos listos para importar en ARCA, ARBA y COMARB. Sin reformatear nada.</p>
+      <ul class="step-items">
+        <li>Libro IVA Digital (RG 4597)</li>
+        <li>Libro de Sueldos Digital y F.1359</li>
+        <li>SIFERE Web y papeles de trabajo en PDF</li>
+      </ul>
     </div>
+
   </div>
 </section>
 
