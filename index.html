@@ -72,7 +72,7 @@
       max-width: 1160px; margin: 0 auto;
       display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
     }
-    .hero-text { text-align: left; }
+    .hero-text { text-align: left; min-width: 0; }
     .hero-eyebrow {
       display: inline-block; background: rgba(255,255,255,0.15);
       color: rgba(255,255,255,0.9); font-size: 0.8rem; font-weight: 600;
@@ -96,9 +96,10 @@
     .btn-hero-secondary:hover { background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.7); }
     .hero-screenshot {
       position: relative;
+      min-width: 0;
     }
     .hero-screenshot img {
-      width: 100%; border-radius: 12px;
+      width: 100%; max-width: 100%; border-radius: 12px;
       box-shadow: 0 24px 64px rgba(0,0,0,0.35), 0 4px 16px rgba(0,0,0,0.2);
       display: block;
     }
