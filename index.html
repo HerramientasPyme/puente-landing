@@ -94,6 +94,19 @@
       border: 2px solid rgba(255,255,255,0.4); transition: all .2s;
     }
     .btn-hero-secondary:hover { background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.7); }
+    .trust-strip { background: var(--gray-50); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; padding: 14px 24px; }
+    .trust-strip-inner { max-width: 900px; margin: 0 auto; display: flex; justify-content: center; align-items: center; gap: 32px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; color: #475569; font-weight: 500; }
+    .trust-item svg { color: var(--green); flex-shrink: 0; }
+    .cta-cierre { background: var(--green); padding: 72px 24px; text-align: center; }
+    .cta-cierre h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0 0 12px; }
+    .cta-cierre p { color: rgba(255,255,255,0.85); font-size: 1.1rem; margin: 0 0 36px; }
+    .cta-cierre-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-cta-blanco { background: #fff; color: var(--green); font-weight: 700; font-size: 1rem; text-decoration: none; padding: 14px 28px; border-radius: 10px; transition: all .2s; box-shadow: 0 4px 16px rgba(0,0,0,0.15); }
+    .btn-cta-blanco:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+    .btn-cta-outline { background: rgba(255,255,255,0.12); color: #fff; font-weight: 600; font-size: 1rem; text-decoration: none; padding: 14px 28px; border-radius: 10px; border: 2px solid rgba(255,255,255,0.4); transition: all .2s; }
+    .btn-cta-outline:hover { background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.7); }
+    .cta-garantia { margin-top: 20px; color: rgba(255,255,255,0.65); font-size: 0.85rem; }
     .hero-screenshot {
       position: relative;
       min-width: 0;
@@ -582,7 +595,7 @@
       <h1>Conectamos tu estudio<br>con tus clientes</h1>
       <p>Gestioná impuestos, comprobantes y vencimientos de tus clientes pyme desde un solo lugar, de forma simple y profesional.</p>
       <div class="hero-ctas">
-        <a href="https://app.puentecontable.com.ar/register" class="btn-hero-primary">Crear cuenta gratis</a>
+        <a href="https://app.puentecontable.com.ar/register" class="btn-hero-primary">Probá 30 días gratis</a>
         <a href="https://wa.me/543364291367?text=Hola%2C+me+interesa+conocer+m%C3%A1s+sobre+Puente+Contable" class="btn-hero-secondary">Contactar por WhatsApp</a>
       </div>
     </div>
@@ -596,6 +609,27 @@
     </div>
   </div>
 </section>
+
+<div class="trust-strip">
+  <div class="trust-strip-inner">
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      30 días de prueba gratis
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      Sin tarjeta de crédito
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      Sin permanencia
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      Cancelás cuando querés
+    </div>
+  </div>
+</div>
 
 <section class="section features-section">
   <div class="section-label">¿Qué hace Puente Contable?</div>
@@ -1123,6 +1157,16 @@
       <div class="faq-body">Por WhatsApp al +54 336 429-1367 o por email a contacto@puentecontable.com.ar. Respondemos a la brevedad.</div>
     </details>
   </div>
+</section>
+
+<section class="cta-cierre">
+  <h2>¿Listo para ordenar tu estudio?</h2>
+  <p>Probalo 30 días sin costo. Sin tarjeta, sin permanencia.</p>
+  <div class="cta-cierre-btns">
+    <a href="https://app.puentecontable.com.ar/register" class="btn-cta-blanco">Probá 30 días gratis</a>
+    <a href="https://wa.me/543364291367?text=Hola%2C+me+interesa+conocer+m%C3%A1s+sobre+Puente+Contable" class="btn-cta-outline" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+  </div>
+  <p class="cta-garantia">Sin compromisos · Cancelás cuando querés · Tus datos siempre disponibles</p>
 </section>
 
 <section class="section contact-section">
