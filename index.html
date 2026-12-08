@@ -109,21 +109,25 @@
     .section-sub { font-size: 1.05rem; color: var(--gray-500); max-width: 540px; margin-bottom: 48px; }
 
     /* FEATURES */
+    .features-section { background: var(--gray-900); }
+    .features-section .section-label { color: #4ade80; }
+    .features-section h2 { color: #fff; }
+    .features-section .section-sub { color: rgba(255,255,255,0.5); }
     .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
     .feature-card {
-      background: var(--white); border: 1px solid var(--gray-200);
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
       border-radius: var(--radius); padding: 28px;
-      transition: box-shadow .2s, transform .2s;
+      transition: box-shadow .2s, transform .2s, background .2s;
     }
-    .feature-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+    .feature-card:hover { background: rgba(255,255,255,0.09); transform: translateY(-3px); }
     .feature-icon {
       width: 44px; height: 44px; border-radius: 10px;
-      background: rgba(8,89,92,0.08);
+      background: rgba(74,222,128,0.12);
       display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
     }
-    .feature-icon svg { width: 22px; height: 22px; color: var(--green); }
-    .feature-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
-    .feature-card p { font-size: 0.9rem; color: var(--gray-500); line-height: 1.6; }
+    .feature-icon svg { width: 22px; height: 22px; color: #4ade80; }
+    .feature-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: #fff; }
+    .feature-card p { font-size: 0.9rem; color: rgba(255,255,255,0.5); line-height: 1.6; }
 
     /* STEPS */
     .steps-section { background: var(--gray-900); border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
@@ -266,7 +270,9 @@
     }
 
     /* ── Ventajas ──────────────────────────────────────── */
-    .ventajas-section { background: var(--gray-50); }
+    .ventajas-section { background: var(--gray-900); }
+    .ventajas-section .section-label { color: #4ade80; }
+    .ventajas-section h2 { color: #fff; }
     .ventajas-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -274,21 +280,21 @@
       margin-top: 36px;
     }
     .ventaja-card {
-      background: var(--white);
-      border: 1.5px solid var(--gray-200);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
       border-radius: var(--radius);
       padding: 24px;
     }
     .ventaja-card h3 {
       font-size: 0.95rem;
       font-weight: 700;
-      color: var(--gray-900);
+      color: #fff;
       margin: 0 0 8px;
       line-height: 1.4;
     }
     .ventaja-card p {
       font-size: 0.87rem;
-      color: var(--gray-500);
+      color: rgba(255,255,255,0.5);
       margin: 0;
       line-height: 1.6;
     }
@@ -523,7 +529,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section features-section">
   <div class="section-label">¿Qué hace Puente Contable?</div>
   <h2>Todo lo que tu estudio necesita,<br>en un solo sistema</h2>
   <p class="section-sub">Organizá tu trabajo, mantené a tus clientes informados y reducí las consultas repetitivas.</p>
