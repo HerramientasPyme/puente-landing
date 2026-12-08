@@ -112,23 +112,16 @@
     }
     .hero-screenshot-bar {
       background: #1e293b;
-      padding: 10px 14px;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
-      gap: 6px;
       border-bottom: 1px solid rgba(255,255,255,0.08);
     }
-    .hero-screenshot-dot {
-      width: 10px; height: 10px; border-radius: 50%;
-    }
-    .hero-screenshot-dot:nth-child(1) { background: #ff5f57; }
-    .hero-screenshot-dot:nth-child(2) { background: #ffbd2e; }
-    .hero-screenshot-dot:nth-child(3) { background: #28c840; }
     .hero-screenshot-url {
       flex: 1; background: rgba(255,255,255,0.08); border-radius: 6px;
-      height: 22px; margin: 0 10px;
-      display: flex; align-items: center; padding: 0 10px;
-      font-size: 0.7rem; color: rgba(255,255,255,0.35); font-family: monospace;
+      height: 24px;
+      display: flex; align-items: center; padding: 0 12px;
+      font-size: 0.72rem; color: rgba(255,255,255,0.4); font-family: monospace;
       letter-spacing: 0.01em;
     }
     .hero-screenshot img {
@@ -143,9 +136,6 @@
       }
       .hero-screenshot-bar {
         padding: 8px 12px;
-      }
-      .hero-screenshot-dot {
-        width: 9px; height: 9px;
       }
       .hero-screenshot-url {
         font-size: 0.65rem;
@@ -580,9 +570,6 @@
     <div class="hero-screenshot">
       <div class="hero-screenshot-inner">
         <div class="hero-screenshot-bar">
-          <div class="hero-screenshot-dot"></div>
-          <div class="hero-screenshot-dot"></div>
-          <div class="hero-screenshot-dot"></div>
           <div class="hero-screenshot-url">app.puentecontable.com.ar</div>
         </div>
         <img src="screenshot-panel.jpg" alt="Panel del estudio de Puente Contable" width="800" height="600" loading="eager">
